@@ -52,6 +52,7 @@ def fix_order_information(_):
         ).delete()
         db.session.delete(current_order)
 
+    current_order.is_completed = True
     db.session.commit()
 
     eventual_response = {
