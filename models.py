@@ -9,6 +9,7 @@ class Orders(db.Model):
     is_business_card = db.Column(db.Boolean, default=False, nullable=False)
     email = db.Column(db.String(127))
     order_schema = db.Column(db.UnicodeText())
+    is_completed = db.Column(db.Boolean, default=False, nullable=False)
 
 
 class Images(db.Model):
